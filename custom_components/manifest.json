@@ -6,6 +6,6 @@
   "documentation": "https://www.home-assistant.io/integrations/lutron",
   "iot_class": "local_polling",
   "loggers": ["pylutron"],
-  "requirements": ["pylutron==0.2.18"],
+  "requirements": ["pylutron @ git+https://github.com/bassrock/pylutron@db/feat/hwi-refactor"],
   "single_config_entry": true
 }
